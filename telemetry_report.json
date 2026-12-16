@@ -1,13 +1,13 @@
 {
-    "generated_at": "2026-12-14 21:57:39",
-    "latest_situational_awareness_index": 77.44,
+    "generated_at": "2026-12-16 00:55:17",
+    "latest_situational_awareness_index": 83.18,
     "diagnostic_status": "\u26a0\ufe0f ANOMALY / JAMMING SUSPECTED: Quiet space weather, but terrestrial flight GNSS integrity is suppressed!",
     "metrics": {
-        "timestamp": "2026-12-14 21:57:39",
+        "timestamp": "2026-12-16 00:55:16",
         "kp_index": 2.0,
-        "gnss_cn0_proxy_dbhz": 34.75,
-        "macro_panic_risk_score": 25.283242489715892,
-        "sai_score": 77.44
+        "gnss_cn0_proxy_dbhz": 26.25,
+        "macro_panic_risk_score": 25.189081665972452,
+        "sai_score": 83.18
     },
-    "total_historical_records": 1150
+    "total_historical_records": 1160
 }
