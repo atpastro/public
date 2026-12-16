@@ -1,13 +1,13 @@
 {
-    "generated_at": "2026-12-16 15:47:11",
-    "latest_situational_awareness_index": 14.51,
-    "diagnostic_status": "\ud83d\udfe2 NOMINAL: Physical regional RF link stable.",
+    "generated_at": "2026-12-16 23:20:07",
+    "latest_situational_awareness_index": 82.41,
+    "diagnostic_status": "\u26a0\ufe0f ANOMALY / JAMMING SUSPECTED: Quiet space weather, but terrestrial flight GNSS integrity is suppressed!",
     "metrics": {
-        "timestamp": "2026-12-16 15:47:11",
+        "timestamp": "2026-12-16 23:20:06",
         "kp_index": 2.0,
-        "gnss_cn0_proxy_dbhz": 43.14,
-        "macro_panic_risk_score": 27.728295764774824,
-        "sai_score": 14.51
+        "gnss_cn0_proxy_dbhz": 32.5,
+        "macro_panic_risk_score": 25.726166045141134,
+        "sai_score": 82.41
     },
-    "total_historical_records": 1170
+    "total_historical_records": 1180
 }
