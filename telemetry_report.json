@@ -1,13 +1,13 @@
 {
-    "generated_at": "2026-12-19 10:28:05",
+    "generated_at": "2026-12-19 15:41:51",
     "latest_situational_awareness_index": 15.73,
     "diagnostic_status": "\ud83d\udfe2 NOMINAL: Physical regional RF link stable.",
     "metrics": {
-        "timestamp": "2026-12-19 10:28:05",
+        "timestamp": "2026-12-19 15:41:50",
         "kp_index": 2.0,
-        "gnss_cn0_proxy_dbhz": 43.58,
+        "gnss_cn0_proxy_dbhz": 42.66,
         "macro_panic_risk_score": 29.93612320187802,
         "sai_score": 15.73
     },
-    "total_historical_records": 1260
+    "total_historical_records": 1270
 }
